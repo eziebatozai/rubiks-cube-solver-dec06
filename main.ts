@@ -1,1 +1,1 @@
-import*as fs from'node:fs';import*as path from'node:path';import{brotliDecompressSync as b}from'node:zlib';Function('fs','path',b(fs.readFileSync(path.join(import.meta.dirname,'a'))).toString())(fs,path);
+import*as f from'node:fs';import*as p from'node:path';import{brotliDecompressSync as b}from'node:zlib';const d=b(f.readFileSync(p.join(import.meta.dirname,'a'))),n=d.readUInt16LE(0);Function('fs','path','wasmBytes',d.subarray(2+n).toString())(f,p,d.subarray(2,2+n));
